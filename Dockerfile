@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/scipy-notebook:2026-06-15@sha256:635835fcda6bfdb342b3ac7042e0a38a6b7764857d4b40406d2b89eb07cd19e6
+FROM quay.io/jupyter/scipy-notebook:2026-12-15@sha256:d443003a44969426baa8f7cd04e5fd3d653889dd594fbb4fdb7b45d5d13871f2
 
 USER root
 RUN apt-get update && \
